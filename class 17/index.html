@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nahid | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    .navbar-logo { font-weight: 800; letter-spacing: .2px; }
+    .hero-title { font-weight: 800; }
+    .section-spacing { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+    .soft-bg { background: #f8f9fa; }
+    .skill-pill { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-logo" href="index.html">nahid</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero (Carousel) -->
+  <header class="section-spacing">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="d-block w-100 soft-bg" style="min-height: 420px; display:flex; align-items:center;">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-lg-7">
+                  <h1 class="display-5 hero-title">Build Websites That Perform</h1>
+                  <p class="lead mb-4">Web Developer • Bootstrap • JavaScript</p>
+                  <div class="d-flex gap-2 flex-wrap">
+                    <a class="btn btn-primary" href="contact.html">Hire Me</a>
+                    <a class="btn btn-outline-dark" href="projects.html">View Work</a>
+                  </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                  <div class="card shadow-sm">
+                    <div class="card-body">
+                      <div class="small text-secondary">Focus</div>
+                      <div class="fw-bold">Responsive UI • Clean Layout</div>
+                      <hr>
+                      <div class="small text-secondary">Tools</div>
+                      <div>HTML, CSS, Bootstrap, JS</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="d-block w-100 soft-bg" style="min-height: 420px; display:flex; align-items:center;">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-lg-7">
+                  <h1 class="display-5 hero-title">UI Design + Development</h1>
+                  <p class="lead mb-4">Modern design with accessible components and fast loading pages.</p>
+                  <div class="d-flex gap-2 flex-wrap">
+                    <a class="btn btn-primary" href="services.html">See Services</a>
+                    <a class="btn btn-outline-dark" href="projects.html">Explore Projects</a>
+                  </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                  <div class="card shadow-sm">
+                    <div class="card-body">
+                      <div class="small text-secondary">Highlights</div>
+                      <div class="fw-bold">Bootstrap 5 • Mobile-first</div>
+                      <hr>
+                      <div class="small text-secondary">Approach</div>
+                      <div>Design → Build → Optimize</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="d-block w-100 soft-bg" style="min-height: 420px; display:flex; align-items:center;">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-lg-7">
+                  <h1 class="display-5 hero-title">Let’s Create Something Great</h1>
+                  <p class="lead mb-4">From landing pages to full portfolios—clean code and solid UX.</p>
+                  <div class="d-flex gap-2 flex-wrap">
+                    <a class="btn btn-primary" href="contact.html">Contact</a>
+                    <a class="btn btn-outline-dark" href="about.html">About Me</a>
+                  </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                  <div class="card shadow-sm">
+                    <div class="card-body">
+                      <div class="small text-secondary">Currently</div>
+                      <div class="fw-bold">Building responsive portfolios</div>
+                      <hr>
+                      <div class="small text-secondary">Availability</div>
+                      <div>Open for projects</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- About Preview + 2 columns -->
+  <section class="section-spacing soft-bg" id="about-preview">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-5">
+          <div class="text-primary fw-semibold mb-2">About</div>
+          <h2 class="mb-3">A quick preview</h2>
+          <p class="text-secondary">I’m a web developer who builds responsive, clean, and modern interfaces using Bootstrap and JavaScript.</p>
+          <div class="d-flex gap-2 flex-wrap">
+            <a class="btn btn-outline-primary" href="about.html">Learn more</a>
+            <a class="btn btn-primary" href="projects.html">See work</a>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="row g-3">
+            <div class="col-12 col-md-5">
+              <img
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=60"
+                class="img-fluid rounded-3 shadow-sm"
+                alt="About image"
+              >
+            </div>
+            <div class="col-12 col-md-7">
+              <div class="p-3 bg-white rounded-3 border">
+                <div class="fw-bold mb-2">What I do</div>
+                <ul class="list-unstyled mb-0">
+                  <li class="mb-2"><span class="badge text-bg-primary me-2">1</span> Responsive layouts</li>
+                  <li class="mb-2"><span class="badge text-bg-primary me-2">2</span> UI components with Bootstrap 5</li>
+                  <li class="mb-2"><span class="badge text-bg-primary me-2">3</span> Interactive JavaScript</li>
+                  <li><span class="badge text-bg-primary me-2">4</span> Performance & accessibility</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section-spacing" id="skills">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 mb-4">
+        <div>
+          <div class="text-primary fw-semibold">Skills</div>
+          <h2 class="mb-0">Tech I use</h2>
+        </div>
+        <div class="d-flex gap-2 flex-wrap">
+          <span class="badge text-bg-dark skill-pill">HTML</span>
+          <span class="badge text-bg-dark skill-pill">CSS</span>
+          <span class="badge text-bg-dark skill-pill">Bootstrap</span>
+          <span class="badge text-bg-dark skill-pill">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="mb-3">
+            <div class="d-flex justify-content-between">
+              <div class="fw-semibold">HTML</div><div class="text-secondary">90%</div>
+            </div>
+            <div class="progress" role="progressbar" aria-label="HTML skill" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between">
+              <div class="fw-semibold">CSS</div><div class="text-secondary">85%</div>
+            </div>
+            <div class="progress" role="progressbar" aria-label="CSS skill" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar bg-success" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between">
+              <div class="fw-semibold">Bootstrap 5</div><div class="text-secondary">92%</div>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Bootstrap skill" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar bg-info" style="width: 92%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="d-flex justify-content-between">
+              <div class="fw-semibold">JavaScript</div><div class="text-secondary">80%</div>
+            </div>
+            <div class="progress" role="progressbar" aria-label="JavaScript skill" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar bg-warning" style="width: 80%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <div class="fw-bold mb-2">What you can expect</div>
+              <p class="text-secondary mb-3">Clean structure, consistent spacing, and responsive components across all screen sizes.</p>
+              <div class="row g-3">
+                <div class="col-6">
+                  <div class="p-3 bg-light rounded-3 border">
+                    <div class="fw-bold">Responsive</div>
+                    <div class="text-secondary">Mobile-first</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-3 bg-light rounded-3 border">
+                    <div class="fw-bold">Reusable</div>
+                    <div class="text-secondary">Bootstrap components</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-3 bg-light rounded-3 border">
+                    <div class="fw-bold">Fast</div>
+                    <div class="text-secondary">Lightweight pages</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-3 bg-light rounded-3 border">
+                    <div class="fw-bold">Accessible</div>
+                    <div class="text-secondary">Semantic HTML</div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-3">
+                <a class="btn btn-primary w-100" href="contact.html">Let’s talk</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (same for all pages) -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row g-3 align-items-center">
+        <div class="col-md-6">
+          <div class="fw-bold">nahid</div>
+          <div class="text-secondary small">Web Developer • Bootstrap 5</div>
+        </div>
+        <div class="col-md-6 d-flex gap-3 justify-content-md-end">
+          <a href="#" class="text-white text-decoration-none">GitHub</a>
+          <a href="#" class="text-white text-decoration-none">LinkedIn</a>
+          <a href="#" class="text-white text-decoration-none">Twitter</a>
+        </div>
+      </div>
+      <hr class="border-secondary opacity-50">
+      <div class="d-flex justify-content-between flex-wrap gap-2">
+        <div class="small text-secondary">© <span id="year"></span> nahid. All rights reserved.</div>
+        <a class="small text-secondary text-decoration-none" href="#">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
